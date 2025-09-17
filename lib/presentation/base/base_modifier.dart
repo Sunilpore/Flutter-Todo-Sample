@@ -1,0 +1,7 @@
+
+
+
+mixin BaseAbstract {
+  initComponent();
+  onBinding();
+}
