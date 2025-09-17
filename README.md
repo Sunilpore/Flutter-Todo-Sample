@@ -1,6 +1,6 @@
 # todo_sample
 
-📌**TODO Sample**
+📌 **TODO Sample**
 A Todo CRUD operation sample project demonstrating Clean Architecture with Flutter.
 
 ## Getting Started
@@ -41,22 +41,25 @@ __Model:__ Data representation at the UI layer
 __Cubit:__ Controls state for UI based on model
 
 
+# 📂 Project Structure
+
+```plaintext
 lib/
-│── data/
-│   ├── api/          # Dio setup, endpoints
-│   ├── models/       # Data models
-│   ├── repositories/ # Repository implementation
+│── 📡 data/                      
+│   ├── 🌐 api/          # Dio setup, endpoints  
+│   ├── 🧩 models/       # Data models  
+│   ├── 📦 repositories/ # Repository implementation  
 │
-│── domain/
-│   ├── entities/     # Business objects
-│   ├── usecases/     # Business logic
+│── 🏗️ domain/  
+│   ├── 🏷️ entities/     # Business objects  
+│   ├── ⚙️ usecases/     # Business logic  
 │
-│── presentation/
-│   ├── cubit/        # Cubit state management
-│   ├── pages/        # Screens (UI)
-│   ├── widgets/      # Reusable widgets
+│── 🎨 presentation/  
+│   ├── 🎛️ cubit/        # Cubit state management  
+│   ├── 📱 pages/        # Screens (UI)  
+│   ├── 🔁 widgets/      # Reusable widgets  
 │
-│── core/             # Common utils, constants, error handling
+│── 🛠️ core/             # Common utils, constants, error handling  
 
 
 ⚡ **Features**
